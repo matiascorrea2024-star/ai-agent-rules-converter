@@ -1,0 +1,28 @@
+{
+  "name": "ai-agent-rules-converter",
+  "version": "1.0.0",
+  "description": "Zero-dependency CLI & library to convert AI coding rules between .cursorrules, Cursor .mdc, CLAUDE.md, AGENTS.md, .windsurfrules, and GitHub Copilot instructions.",
+  "type": "module",
+  "bin": {
+    "ai-rules-convert": "./src/cli.js"
+  },
+  "main": "./src/converter.js",
+  "scripts": {
+    "test": "node test/test.js"
+  },
+  "keywords": [
+    "claude-code",
+    "cursorrules",
+    "agents-md",
+    "windsurf",
+    "copilot",
+    "ai-coding",
+    "llm-rules"
+  ],
+  "author": "Matias Correa (LumaStudio)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://matiascorrea2024-star.github.io/lumastudio-seo-tools/cursorrules-to-claude-md-converter.html"
+}
