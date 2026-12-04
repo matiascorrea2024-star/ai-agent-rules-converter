@@ -25,5 +25,6 @@ node src/cli.js --in starters/02-nextjs-app-router-prod.md --all --out-dir ./con
 
 ## Complete 20-Stack Production Vault ($24 One-Time)
 Unlock **all 20 battle-tested production rule architectures** pre-rendered across **all 5 AI coding harnesses (100 drop-in files)** — covering Node.js SSRF, Next.js App Router, Shopify OS 2.0, Python FastAPI, Stripe/PayPal penny-exact billing, Browser MV3 Extensions, Playwright E2E, Hostile Code Auditing, PostgreSQL/Prisma, Strict TypeScript, Tailwind WCAG 2.2, MCP Servers, n8n v1.x, Apify PPE Actors, 2026 GEO/`llms.txt`, Docker/CI-CD, Surgical Git, Token Hygiene, React 19, and API Resilience:
+- **100-File Multi-Harness AI Coding Rules 2026 Vault ($24 Instant ZIP):** https://matiascorrea6.gumroad.com/l/smgzj
 - **LumaStudio Store:** https://matiascorrea6.gumroad.com/
 - **Companion 8-Tool Local MCP Server:** https://github.com/matiascorrea2024-star/lumastudio-mcp-suite
